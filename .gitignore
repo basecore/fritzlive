@@ -1,0 +1,17 @@
+.gradle/
+**/build/
+.idea/
+local.properties
+__pycache__/
+*.apk
+*.pem
+*.key
+*.p12
+*.jks
+*.token
+.fritzpass
+fritzlive_out*/
+*.log
+*.csv
+geraete.json
+namen.txt

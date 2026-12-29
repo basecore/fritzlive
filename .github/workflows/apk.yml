@@ -1,0 +1,56 @@
+name: Debug-APK
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Oberflächen-Patch im Build anwenden
+        shell: bash
+        run: |
+          patch_file=$(mktemp)
+          base64 --decode patches/main-activity.patch.gz.b64 | gzip -dc > "$patch_file"
+          echo "f0062302de388a6be363410d061a6db5c9e8b29d54cf52b629949991100d9a11  $patch_file" | sha256sum --check
+          git apply --check "$patch_file"
+          git apply "$patch_file"
+      - name: Länder-Tab einfügen
+        run: |
+          python3 tools/add_laender_tab.py
+          python3 tools/fix_laender_tab.py
+          python3 tools/land_details.py
+      - name: Kategorien und Gerätefilter anwenden
+        run: python3 tools/add_taxonomy_device_filter.py
+      - name: Sitzung fortsetzen und Reset anwenden
+        run: python3 tools/add_session_resume.py
+      - name: Optionen und OpenStreetMap anwenden
+        run: python3 tools/add_ui_options_maps.py
+      - name: Länder-Flaggen und Heatmap-Karte anwenden
+        run: python3 tools/fix_lands_map.py
+      - name: Mehrfach-Gerätefilter und Karten-Zoom anwenden
+        run: python3 tools/add_multi_filter_zoom.py
+      - name: Manuelle Domain-Kategorien anwenden
+        run: python3 tools/add_manual_categories.py
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+      - name: Android SDK pruefen und ergaenzen
+        run: |
+          SDK="${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
+          SDKMANAGER=$(ls "$SDK"/cmdline-tools/*/bin/sdkmanager 2>/dev/null | head -1)
+          yes | "$SDKMANAGER" --licenses > /dev/null 2>&1 || true
+          if [ ! -d "$SDK/platforms/android-35" ]; then "$SDKMANAGER" "platforms;android-35"; fi
+          if [ ! -d "$SDK/build-tools/34.0.0" ]; then "$SDKMANAGER" "build-tools;34.0.0"; fi
+          echo "sdk.dir=$SDK" > local.properties
+      - run: gradle --no-daemon :app:assembleDebug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: FritzLive-Android-Debug
+          path: app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
