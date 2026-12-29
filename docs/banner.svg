@@ -1,19 +1,11 @@
 <svg xmlns='http://www.w3.org/2000/svg' width='1200' height='320' viewBox='0 0 1200 320' font-family='Roboto,Arial,sans-serif'>
-<defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#101A2E'/><stop offset='1' stop-color='#C8102E'/></linearGradient></defs>
+<defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0C151D'/><stop offset='1' stop-color='#172732'/></linearGradient></defs>
 <rect width='1200' height='320' rx='28' fill='url(#g)'/>
 <g transform='translate(150,160)'>
-<circle r='92' fill='#0C1424'/>
-<g stroke='#6FD3FF' stroke-width='10' fill='none' stroke-linecap='round'>
-<path d='M-46 26 L-18 2 L4 14 L30 -18 L48 -8'/>
+<circle r='96' fill='#69EAD2'/>
+<path d='M-56,6 h24 l12,-28 l18,56 l12,-28 h32' fill='none' stroke='#0C2B26' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/>
 </g>
-<circle cx='30' cy='-18' r='10' fill='#FFC85C'/>
-</g>
-<g transform='translate(1050,160)'>
-<circle r='92' fill='#0C1424'/>
-<rect x='-52' y='-38' width='104' height='34' rx='8' fill='none' stroke='#FF7BAE' stroke-width='8'/>
-<rect x='-52' y='4' width='104' height='34' rx='8' fill='none' stroke='#9BE38B' stroke-width='8'/>
-</g>
-<text x='600' y='150' text-anchor='middle' font-size='56' font-weight='700' fill='#FFFFFF'>FritzLive</text>
-<text x='600' y='204' text-anchor='middle' font-size='26' fill='#FFD9DE'>DNS, DHCP, mDNS und TLS-SNI von der FRITZ!Box</text>
-<text x='600' y='250' text-anchor='middle' font-size='20' fill='#FFE9EC'>Lokal auf dem Handy · ohne Cloud · Deutsch · English · Français</text>
+<text x='290' y='150' font-size='64' font-weight='700' fill='#69EAD2'>FritzLive</text>
+<text x='290' y='200' font-size='26' fill='#EDF5F8'>DNS, DHCP, mDNS und TLS-SNI von der FRITZ!Box</text>
+<text x='290' y='244' font-size='20' fill='#ACBFCA'>Lokal auf dem Handy · ohne Cloud · auf Deutsch</text>
 </svg>

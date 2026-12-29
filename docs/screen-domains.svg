@@ -1,26 +1,14 @@
 <svg xmlns='http://www.w3.org/2000/svg' width='360' height='720' viewBox='0 0 360 720' font-family='Roboto,Arial,sans-serif'>
-<rect width='360' height='720' rx='40' fill='#1F1F1F'/>
-<rect x='8' y='8' width='344' height='704' rx='33' fill='#F5F6F8'/>
-<text x='28' y='76' font-size='20' font-weight='700' fill='#1F1F1F'>Domains</text>
-<rect x='24' y='94' width='312' height='40' rx='20' fill='#FFFFFF'/>
-<text x='44' y='119' font-size='12' fill='#8A8F98'>Suchen…</text>
-<rect x='24' y='150' width='312' height='196' rx='22' fill='#FFFFFF'/>
-<text x='42' y='178' font-size='13' font-weight='700' fill='#1F1F1F'>Kategorien</text>
-<rect x='42' y='192' width='120' height='26' rx='13' fill='#FDE7EA'/><text x='54' y='210' font-size='11' fill='#C8102E'>Streaming 42%</text>
-<rect x='172' y='192' width='120' height='26' rx='13' fill='#E7F0FD'/><text x='184' y='210' font-size='11' fill='#1B5FBF'>Social 18%</text>
-<rect x='42' y='228' width='120' height='26' rx='13' fill='#EAF7E6'/><text x='54' y='246' font-size='11' fill='#2E7D32'>System 14%</text>
-<rect x='172' y='228' width='120' height='26' rx='13' fill='#FFF4DA'/><text x='184' y='246' font-size='11' fill='#A06A00'>Werbung 9%</text>
-<rect x='42' y='270' width='250' height='56' rx='14' fill='#F5F6F8'/>
-<text x='56' y='292' font-size='12' fill='#1F1F1F'>video.example.org</text>
-<text x='56' y='310' font-size='10' fill='#5A6270'>1.204 Anfragen · Streaming</text>
-<rect x='24' y='362' width='312' height='262' rx='22' fill='#FFFFFF'/>
-<text x='42' y='390' font-size='13' font-weight='700' fill='#1F1F1F'>Top-Domains</text>
-<text x='42' y='418' font-size='12' fill='#1F1F1F'>video.example.org</text><text x='300' y='418' font-size='12' fill='#5A6270' text-anchor='end'>312</text>
-<line x1='42' y1='430' x2='318' y2='430' stroke='#E6E8EC'/>
-<text x='42' y='452' font-size='12' fill='#1F1F1F'>chat.example.net</text><text x='300' y='452' font-size='12' fill='#5A6270' text-anchor='end'>188</text>
-<line x1='42' y1='464' x2='318' y2='464' stroke='#E6E8EC'/>
-<text x='42' y='486' font-size='12' fill='#1F1F1F'>cloud.example.com</text><text x='300' y='486' font-size='12' fill='#5A6270' text-anchor='end'>141</text>
-<line x1='42' y1='498' x2='318' y2='498' stroke='#E6E8EC'/>
-<text x='42' y='520' font-size='12' fill='#1F1F1F'>shop.example.de</text><text x='300' y='520' font-size='12' fill='#5A6270' text-anchor='end'>97</text>
-<text x='180' y='690' text-anchor='middle' font-size='10' fill='#8A8F98'>Illustration der App</text>
+<rect width='360' height='720' rx='40' fill='#000'/>
+<rect x='8' y='8' width='344' height='704' rx='33' fill='#0C151D'/>
+<text x='24' y='72' font-size='26' font-weight='700' fill='#69EAD2'>FritzLive</text>
+<rect x='24' y='96' width='312' height='38' rx='10' fill='#172732'/><text x='40' y='120' font-size='13' fill='#ACBFCA'>Suchen: Gerät, Domain, IP …</text>
+<rect x='24' y='146' width='312' height='74' rx='12' fill='#172732'/><text x='38' y='166' font-size='11' fill='#7CC4FF'>×312 · Streaming · Deutschland</text><text x='38' y='188' font-size='15' font-weight='700' fill='#EDF5F8'>video.example.org</text><text x='38' y='208' font-size='11' fill='#ACBFCA'>Wohnzimmer-TV · ↑12 MB ↓840 MB</text>
+<rect x='24' y='228' width='312' height='74' rx='12' fill='#172732'/><text x='38' y='248' font-size='11' fill='#FF8FD1'>×188 · Social · Irland</text><text x='38' y='270' font-size='15' font-weight='700' fill='#EDF5F8'>chat.example.net</text><text x='38' y='290' font-size='11' fill='#ACBFCA'>Handy Anna · ↑3 MB ↓48 MB</text>
+<rect x='24' y='310' width='312' height='74' rx='12' fill='#172732'/><text x='38' y='330' font-size='11' fill='#ACBFCA'>×141 · Lokal</text><text x='38' y='352' font-size='15' font-weight='700' fill='#EDF5F8'>nas.fritz.box</text><text x='38' y='372' font-size='11' fill='#ACBFCA'>Laptop · ↑1 MB ↓1 MB</text>
+<rect x='24' y='392' width='312' height='74' rx='12' fill='#172732'/><text x='38' y='412' font-size='11' fill='#FF7A7A'>×97 · Werbung</text><text x='38' y='434' font-size='15' font-weight='700' fill='#EDF5F8'>ads.example.com</text><text x='38' y='454' font-size='11' fill='#ACBFCA'>Laptop · ↑20 KB ↓40 KB</text>
+<rect x='24' y='640' width='96' height='46' rx='12' fill='#FF7A7A'/><text x='72' y='669' text-anchor='middle' font-size='14' fill='#06231F'>■ Stopp</text>
+<rect x='126' y='640' width='96' height='46' rx='12' fill='#172732'/><text x='174' y='669' text-anchor='middle' font-size='14' fill='#EDF5F8'>Speichern</text>
+<rect x='228' y='640' width='46' height='46' rx='12' fill='#172732'/><text x='251' y='669' text-anchor='middle' font-size='14' fill='#69EAD2'>KI</text>
+<rect x='280' y='640' width='56' height='46' rx='12' fill='#172732'/><text x='308' y='669' text-anchor='middle' font-size='14' fill='#EDF5F8'>Box</text>
 </svg>
