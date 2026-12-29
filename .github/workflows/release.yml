@@ -37,6 +37,10 @@ jobs:
         run: python3 tools/add_multi_filter_zoom.py
       - name: Manuelle Domain-Kategorien anwenden
         run: python3 tools/add_manual_categories.py
+      - name: Projektlink korrigieren
+        run: |
+          grep -rl 'basecore/fritzlive-android' app/src | xargs -r sed -i 's#basecore/fritzlive-android#basecore/fritzlive#g'
+          if grep -rn 'fritzlive-android' app/src; then echo 'Alter Projektlink noch vorhanden'; exit 1; fi
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
