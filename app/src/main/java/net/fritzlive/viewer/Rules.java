@@ -29,8 +29,6 @@ final class Rules {
         // First match wins: classify function-specific endpoints before provider rules.
         domains("iCloud Privat-Relay (Endpunkt)", "Umgehung", "mask.apple-dns.net mask.icloud.com mask-h2.icloud.com mask-api.icloud.com apple-native-relay.apple.com"),
         domains("VPN/DoH (Endpunkt)", "Umgehung", "cloudflare-dns.com dns.google nextdns.io quad9.net nordvpn.com protonvpn.com expressvpn.com windscribe.com hide.me mullvad.net tailscale.com wireguard.com"),
-        domains("Roblox-Sprachdienst", "Messenger", "voice.roblox.com"),
-        domains("Roblox-Analytics", "Werbung", "tracing.roblox.com ephemeralcounters.api.roblox.com"),
         domains("Prime Video Analytics", "Werbung", "global.wetfs.insights.video.a2z.com"),
         domains("Werbung/Analytics", "Werbung", "adnxs.com adgrx.com omnitagjs.com s2.paa-reporting-advertising.amazon adtelligent.com 3lift.com tps.dv.tech flashtalking.com adtrafficquality.google onetag-sys.com 1rx.io app-analytics-services.com dynatrace.com firebaselogging-pa.googleapis.com abtest-va-sg.data.mioffice.cn toblog.tobsnssdk.com"),
         new Rule("Werbung/Tracking", "doubleclick|googlesyndication|googleadservices|adservice[.]google|app-measurement|adjust[.]com|appsflyer|criteo|taboola|outbrain|scorecardresearch|adsrvr|rubiconproject|pubmatic|smartadserver|analytics[.]tiktok|business-api[.]tiktok|ads[.]tiktok|log[.]byteoversea|unityads|ads[.]unity|applovin|ironsrc|vungle|chartboost|inmobi|admob|adcolony|startapp|kochava|singular[.]net|pangle|mopub|crashlytics", "Werbung"),
